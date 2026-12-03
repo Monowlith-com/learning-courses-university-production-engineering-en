@@ -2,9 +2,9 @@
 document_id: university_production_engineering_en:_index
 series_id: university_production_engineering_en:_index
 series_part: 2
-document_version: 1.0.0
+document_version: 1.0.2
 created: '2026-12-02'
-updated: '2026-12-02'
+updated: '2026-12-03'
 title: Course overview – Production Engineering
 author: Stephan Kühn
 document_type: Course overview
@@ -29,11 +29,13 @@ license: CC BY-NC-SA 4.0 International
 
 ## Audience and prerequisites {#S1}
 
-Free self-study course at introductory university level. No accredited degree. School mathematics, elementary mechanics, materials and units.
+Free self-study course at university level with advanced and bridging lessons. No accredited degree. School mathematics, elementary mechanics, materials and units.
 
 ## Learning outcomes and scope {#S2}
 
-8 modules, 24 lessons. Compare manufacturing processes, calculate basic process and quality measures and design a justified manufacturing route.
+11 modules, 30 lessons. Compare manufacturing processes, calculate basic process and quality measures and design a justified manufacturing route.
+
+M1–M8 form the foundations path. M9 contains a bachelor elective and a bridge to scientific methods. M10 extends stochastic production systems and digital manufacturing data. M11 adds polymer processing as bachelor core material (after M2) and an advanced forming model as a master elective.
 
 ## Modules and lessons {#S3}
 
@@ -91,6 +93,21 @@ Free self-study course at introductory university level. No accredited degree. S
 - [M8-L1 – Additive manufacturing and process selection](30-M08-L01.md)
 - [M8-L2 – Energy, material flow and sustainability](30-M08-L02.md)
 - [M8-L3 – Project: manufacturing route and quality plan](30-M08-L03.md)
+
+### M9 – Methods and transition
+
+- [M9-L1 – Design for manufacturing and assembly](30-M09-L01.md)
+- [M9-L2 – Design of experiments and interactions](30-M09-L02.md)
+
+### M10 – Advanced production systems
+
+- [M10-L1 – Queues and discrete-event simulation](30-M10-L01.md)
+- [M10-L2 – Digital thread and traceable manufacturing data](30-M10-L02.md)
+
+### M11 – Advanced manufacturing processes
+
+- [M11-L1 – Polymer processing: injection molding, extrusion and thermoforming](30-M11-L01.md)
+- [M11-L2 – Forming forces, flow stress and model validation](30-M11-L02.md)
 
 ## Support material {#S4}
 

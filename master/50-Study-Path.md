@@ -1,10 +1,10 @@
 ---
 document_id: university_production_engineering_en:_study_path
 series_id: university_production_engineering_en:_index
-series_part: 27
-document_version: 1.0.0
+series_part: 33
+document_version: 1.0.2
 created: '2026-12-02'
-updated: '2026-12-02'
+updated: '2026-12-03'
 title: Study path – Production Engineering
 author: Stephan Kühn
 document_type: Study path
@@ -42,9 +42,15 @@ Follow module order. Derive key equations, record units and assumptions, solve e
 7. [Production organization](30-M07-L01.md) – Capacity, takt and bottlenecks; Inventory, lead time and pull; Costs and factory layout
 8. [Modern production](30-M08-L01.md) – Additive manufacturing and process selection; Energy, material flow and sustainability; Project: manufacturing route and quality plan
 
+
+9. [Methods and transition](30-M09-L01.md) – design for manufacturing as an elective; design of experiments as a bridge.
+10. [Advanced production systems](30-M10-L01.md) – queues and simulation; digital thread as an elective.
+
+11. [Advanced manufacturing processes](30-M11-L01.md) – polymer processing and forming force model. Study M11-L1 after M2 and M11-L2 after M9-L2.
+
 ## Completion {#S3}
 
-Complete the final project lesson. Evaluate model, calculations, uncertainty and limitations using the rubric; preserve raw data and analysis for reproducibility. No formal certification.
+Complete the foundations project [M8-L3](30-M08-L03.md). Evaluate model, calculations, uncertainty and limitations using the rubric; preserve raw data and analysis for reproducibility. For advanced study, extend the project report with an experimental design (M9-L2), a capacity/waiting-time analysis (M10-L1), a traceable dataset (M10-L2) and an analytical model comparison (M11-L2). No formal certification.
 
 ## References and return {#S4}
 
