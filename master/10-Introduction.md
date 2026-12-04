@@ -2,9 +2,9 @@
 document_id: university_production_engineering_en:_introduction
 series_id: university_production_engineering_en:_index
 series_part: 1
-document_version: 1.0.1
+document_version: 1.0.2
 created: '2026-12-02'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Introduction – Production Engineering
 author: Stephan Kühn
 document_type: Introduction
@@ -48,6 +48,8 @@ We use mechanical and thermal models, worked calculations, process comparisons a
 Applications range from one-off to series production. A metal housing might be made by casting, finish machining and dimensional inspection; for a polymer cover, mold geometry, cooling and warpage matter. In a production line, material flow and order data connect individual processes. No operating or setup instructions for hazardous machinery are provided; practical work requires qualified training.
 
 Materials science and mechanics explain material behavior and loads, while thermodynamics and heat transfer explain temperature development. Metrology, statistics and control engineering support stable quality; computer science and business administration support planning, data integration and resource decisions. Production engineering combines these perspectives on manufacturability. A current challenge is linking product requirements, manufacturing data and inspection consistently in digital form so that process decisions remain traceable.
+
+Study M12-L1 after M7-L2 for Bachelor-level depth, and M12-L2 after M9-L2 as a Master elective. Extend the project with a material schedule and capacity check or a constrained process optimization and confirmation experiment.
 
 ## Start the course {#S6}
 

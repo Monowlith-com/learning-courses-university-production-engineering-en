@@ -1,10 +1,10 @@
 ---
 document_id: university_production_engineering_en:_sources
 series_id: university_production_engineering_en:_index
-series_part: 34
-document_version: 1.0.2
+series_part: 45
+document_version: 1.0.4
 created: '2026-12-02'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Source register – Production Engineering
 author: Stephan Kühn
 document_type: Sources
@@ -33,6 +33,12 @@ license: CC BY-NC-SA 4.0 International
 - [Leibniz Universität Hannover – Introduction to manufacturing engineering](https://www.ifum.uni-hannover.de/en/studies/courses/introduction-to-manufacturing-engineering) · Curricular orientation · Last accessed: 2026-12-02
 - [TU Berlin – Production Engineering M.Sc.](https://www.tu.berlin/en/studying/study-programs/all-programs-offered/study-course/production-engineering-m-sc) · Curricular orientation · Historical reference; renewed direct retrieval not confirmed · Last accessed: 2026-12-02
 
+- [Universität Bremen – Maschinenbau und Verfahrenstechnik BSc](https://www.uni-bremen.de/studium/orientieren-bewerben/studienangebot/dbs/study/maschinenbau-und-verfahrenstechnik-bachelor) · Engineering foundations and specialization · Last accessed: 2026-12-04 · Used in [Study path](50-Study-Path.md)
+- [Universität Bremen – Produktionstechnik MSc](https://www.uni-bremen.de/studium/orientieren-bewerben/studienangebot/dbs/study/produktionstechnik-maschinenbau-und-verfahrenstechnik-master) · Master pathways, compulsory and elective areas · Last accessed: 2026-12-04 · Used in [Study path](50-Study-Path.md)
+- [University of Cambridge – Manufacturing Engineering Tripos](https://www.admissions.eng.cam.ac.uk/areas/met) · Materials, processes, systems and management · Last accessed: 2026-12-04 · Used in [Study path](50-Study-Path.md)
+- [MIT – Introduction to Manufacturing Systems](https://meche.mit.edu/featured-classes/introduction-to-manufacturing-systems) · Manufacturing systems, modelling and optimization · Last accessed: 2026-12-04 · Used in [Study path](50-Study-Path.md)
+- [MIT – Manufacturing Processes and Systems](https://meche.mit.edu/featured-classes/manufacturing-processes-and-systems) · Processes and system relationships · Last accessed: 2026-12-04 · Used in [Study path](50-Study-Path.md)
+
 ## References and lesson mapping {#S2}
 
 - [MIT OpenCourseWare – Design and Manufacturing II, lecture notes](https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/lists/lecture-notes/) · _introduction, M1-L1, M1-L2, M1-L3, M2-L1, M2-L3, M3-L1, M3-L2, M3-L3, M4-L1, M4-L2, M4-L3, M5-L1, M5-L2, M6-L1, M7-L1, M7-L3, M8-L1, M8-L2, M8-L3 · Last accessed: 2026-12-02
@@ -57,6 +63,20 @@ license: CC BY-NC-SA 4.0 International
 
 - [MIT OpenCourseWare – Polymer Engineering, lecture notes](https://ocw.mit.edu/courses/3-064-polymer-engineering-fall-2003/pages/lecture-notes/) · M11-L1 · Last accessed: 2026-12-03
 - [The Open University – Vacuum Forming (Thermoforming)](https://www.open.edu/openlearn/science-maths-technology/engineering-technology/manupedia/vacuum-forming-thermoforming) · M11-L1 · Last accessed: 2026-12-03
+
+- [MIT OpenCourseWare – 2.854 Introduction to Manufacturing Systems: Material Requirements Planning](https://ocw.mit.edu/courses/2-854-introduction-to-manufacturing-systems-fall-2016/4eec617bb52d64f4ea1bed6d9905bc00_MIT2_854F16_MatrialRequire.pdf) · PDF pages 4–5: backward scheduling and bill of materials · Last accessed: 2026-12-04 · Used in [M12-L1 – Material requirements planning and backward scheduling](30-M12-L01.md)
+- [NIST/SEMATECH – e-Handbook of Statistical Methods, Response surface designs](https://www.itl.nist.gov/div898/handbook/pri/section3/pri336.htm) · Curvature and experimental design · Last accessed: 2026-12-04 · Used in [M12-L2 – Response surfaces and constrained process optimization](30-M12-L02.md)
+- [NIST/SEMATECH – Single response: Optimization when there is adequate quadratic fit](https://www.itl.nist.gov/div898/handbook/pri/section5/pri5514.htm) · Local quadratic models and checking the optimum · Last accessed: 2026-12-04 · Used in [M12-L2 – Response surfaces and constrained process optimization](30-M12-L02.md)
+
+- [Leibniz Universität Hannover – Lasermaterialbearbeitung](https://www.ita.uni-hannover.de/studium/lehrveranstaltungen/lasermaterialbearbeitung) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M13-L1](30-M13-L01.md)
+- [MIT OpenCourseWare – Micro/Nano Processing Technology, syllabus](https://ocw.mit.edu/courses/6-152j-micro-nano-processing-technology-fall-2005/pages/syllabus/) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M13-L2](30-M13-L02.md)
+- [NIST – In-process optical measurement and compensation of machine tool thermal deformations](https://www.nist.gov/publications/process-optical-measurement-and-compensation-machine-tool-thermal-deformations) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M13-L3](30-M13-L03.md)
+- [MIT OpenCourseWare – Introduction to Manufacturing Systems](https://ocw.mit.edu/courses/2-854-introduction-to-manufacturing-systems-fall-2016/) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M14-L1](30-M14-L01.md)
+- [MIT OpenCourseWare – Introduction to Manufacturing Systems, inventory models](https://ocw.mit.edu/courses/2-854-introduction-to-manufacturing-systems-fall-2016/) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M14-L2](30-M14-L02.md)
+- [Leibniz Universität Hannover – Produktion und Logistik, Lehrinhalte (auslaufender Studiengang)](https://www.uni-hannover.de/studium/studienangebot/info/studiengang/detail/produktion-und-logistik-1) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M14-L3](30-M14-L03.md)
+- [NIST – Digital Twins for Advanced Manufacturing: The Standardized Approach](https://www.nist.gov/publications/digital-twins-advanced-manufacturing-standardized-approach) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M15-L1](30-M15-L01.md)
+- [NIST – Validation of upgrades to the NIST M48 vision measurement system](https://www.nist.gov/publications/validation-upgrades-nist-m48-vision-measurement-system) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M15-L2](30-M15-L02.md)
+- [NIST – Measurement Science for Additive Manufacturing Program](https://www.nist.gov/programs-projects/measurement-science-additive-manufacturing-program) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M15-L3](30-M15-L03.md)
 
 ## Provenance {#S3}
 

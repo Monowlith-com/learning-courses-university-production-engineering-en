@@ -2,9 +2,9 @@
 document_id: university_production_engineering_en:_index
 series_id: university_production_engineering_en:_index
 series_part: 2
-document_version: 1.0.2
+document_version: 1.0.4
 created: '2026-12-02'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Course overview – Production Engineering
 author: Stephan Kühn
 document_type: Course overview
@@ -33,7 +33,7 @@ Free self-study course at university level with advanced and bridging lessons. N
 
 ## Learning outcomes and scope {#S2}
 
-11 modules, 30 lessons. Compare manufacturing processes, calculate basic process and quality measures and design a justified manufacturing route.
+15 modules, 41 lessons. Compare manufacturing processes, calculate basic process and quality measures and design a justified manufacturing route.
 
 M1–M8 form the foundations path. M9 contains a bachelor elective and a bridge to scientific methods. M10 extends stochastic production systems and digital manufacturing data. M11 adds polymer processing as bachelor core material (after M2) and an advanced forming model as a master elective.
 
@@ -108,6 +108,31 @@ M1–M8 form the foundations path. M9 contains a bachelor elective and a bridge 
 
 - [M11-L1 – Polymer processing: injection molding, extrusion and thermoforming](30-M11-L01.md)
 - [M11-L2 – Forming forces, flow stress and model validation](30-M11-L02.md)
+
+### M12 – Planning and process optimization
+
+Study M12-L1 after M7-L2 for Bachelor-level depth, and M12-L2 after M9-L2 as a Master elective. Extend the project with a material schedule and capacity check or a constrained process optimization and confirmation experiment.
+
+- [M12-L1 – Material requirements planning and backward scheduling](30-M12-L01.md)
+- [M12-L2 – Response surfaces and constrained process optimization](30-M12-L02.md)
+
+### M13 – Precision and advanced manufacturing
+
+- [M13-L1 – Laser processing: energy input and process selection](30-M13-L01.md) – Distinguish power density and line energy and justify selection of a laser process.
+- [M13-L2 – Microfabrication: lithography, films and etching](30-M13-L02.md) – Explain a lithographic process chain and estimate a lateral etch error.
+- [M13-L3 – Thermal machine errors and compensation](30-M13-L03.md) – Estimate thermal expansion and validate a compensation model.
+
+### M14 – Production logistics and factory planning
+
+- [M14-L1 – Machine scheduling](30-M14-L01.md) – Compare feasible sequences in a two-machine flow shop and compute makespan.
+- [M14-L2 – Reorder policy and safety stock](30-M14-L02.md) – Calculate reorder point and safety stock and distinguish service-level concepts.
+- [M14-L3 – Factory planning with transport matrix and layout comparison](30-M14-L03.md) – Compare two layouts using weighted transport distances and formulate constraints.
+
+### M15 – Digital and connected manufacturing
+
+- [M15-L1 – Digital twin: state model and validation](30-M15-L01.md) – Distinguish a virtual state model from a visualization and assess residuals.
+- [M15-L2 – Industrial machine vision and inspection decisions](30-M15-L02.md) – Calibrate an optical inspection task and distinguish false acceptance from false rejection.
+- [M15-L3 – Additive manufacturing: monitoring and qualification](30-M15-L03.md) – Distinguish process indicators from part evidence and design a qualification plan.
 
 ## Support material {#S4}
 
